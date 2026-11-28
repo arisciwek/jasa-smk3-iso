@@ -333,7 +333,7 @@
       "type": "create",
       "title": "Mengubah Laporan Near Miss Menjadi Perbaikan Nyata",
       "category": "Case Study",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-case-study.svg",
       "imageAlt": "Ilustrasi pelaporan near miss untuk pencegahan kecelakaan kerja",
       "keywords": [
@@ -341,7 +341,9 @@
         "pelaporan bahaya",
         "investigasi K3"
       ],
-      "brief": "Gunakan skenario anonim untuk menjelaskan alur laporan, analisis, umpan balik, dan tindakan."
+      "brief": "Gunakan skenario anonim untuk menjelaskan alur laporan, analisis, umpan balik, dan tindakan.",
+      "publishedAt": "2026-11-28T17:35:54Z",
+      "slug": "pelaporan-near-miss"
     },
     {
       "id": "audit-setelah-insiden",
