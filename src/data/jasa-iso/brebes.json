@@ -1,9 +1,10 @@
 {
   "slug": "brebes",
-  "lastmod": "2026-10-09T04:28:42Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-11-28T17:28:50Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Brebes dapat diarahkan pada pengukuran kemajuan penerapan agar rencana kerja dapat diperiksa kembali. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Brebes merupakan wilayah di Jawa Tengah yang memiliki posisi strategis sebagai daerah penghubung antara jalur Pantura dan akses menuju Jawa bagian tengah. Karakteristik wilayah ini mencakup perpaduan antara sektor pertanian yang dominan serta aktivitas ekonomi masyarakat yang berkembang di sepanjang koridor transportasi utama. Kondisi geografis dan dinamika sosial ekonomi lokal memberikan konteks tersendiri bagi berbagai organisasi yang beroperasi di area ini. Pemahaman terhadap lingkungan lokal tersebut menjadi penting bagi entitas yang ingin menyelaraskan standar operasional mereka dengan realitas wilayah di Brebes."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
