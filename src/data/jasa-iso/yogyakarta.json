@@ -1,9 +1,10 @@
 {
   "slug": "yogyakarta",
-  "lastmod": "2026-10-09T04:47:12Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-01T17:16:13Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Yogyakarta dapat diarahkan pada evaluasi kepatuhan, audit internal, dan tindakan perbaikan. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Yogyakarta dikenal sebagai salah satu kota peninggalan budaya yang masih hidup di Indonesia. Provinsi Daerah Istimewa Yogyakarta memiliki ciri khas yang kuat terkait tradisi dan adat Jawa, dengan Keraton sebagai simbol identitas daerah yang terus dijaga. Kota ini juga dikenal sebagai pusat pendidikan karena kehadiran sejumlah perguruan tinggi besar, sehingga menimbulkan suasana akademis yang kental. Kehidupan sosial masyarakatnya banyak dibentuk oleh nilai-nilai kearifan lokal yang masih diwariskan secara turun-temurun."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
