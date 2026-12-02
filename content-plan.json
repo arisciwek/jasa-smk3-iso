@@ -351,14 +351,16 @@
       "type": "create",
       "title": "Apa yang Perlu Diperiksa Setelah Insiden Kerja",
       "category": "Case Study",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-case-study.svg",
       "imageAlt": "Ilustrasi evaluasi sistem K3 setelah insiden kerja",
       "keywords": [
         "evaluasi insiden kerja",
         "investigasi kecelakaan"
       ],
-      "brief": "Jelaskan pemeriksaan sistem, bukti, faktor organisasi, dan tindak lanjut tanpa menyalahkan korban."
+      "brief": "Jelaskan pemeriksaan sistem, bukti, faktor organisasi, dan tindak lanjut tanpa menyalahkan korban.",
+      "publishedAt": "2026-12-02T22:46:20Z",
+      "slug": "audit-setelah-insiden"
     },
     {
       "id": "checklist-k3-mingguan",
