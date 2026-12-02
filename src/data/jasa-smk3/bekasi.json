@@ -1,9 +1,10 @@
 {
   "slug": "bekasi",
-  "lastmod": "2026-10-09T05:36:12Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-02T22:38:23Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Bekasi dapat diarahkan pada penyusunan prioritas perbaikan berdasarkan risiko, bukan urutan dokumen. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Bekasi, yang termasuk dalam wilayah administratif Jakarta dan sekitarnya, memiliki karakteristik sebagai kota penyangga yang dinamis dan terus berkembang. Sebagai bagian dari kawasan metropolitan terbesar di Indonesia, kota ini menjadi rumah bagi beragam komunitas dan sektor usaha, mulai dari skala kecil hingga besar. Perpaduan antara penduduk lokal dan pendatang menciptakan lingkungan bisnis yang unik. Bagi para pemangku kepentingan di Bekasi, pemahaman akan konteks lokal ini menjadi modal penting dalam merancang pendekatan yang sesuai dengan kebutuhan dan karakteristik wilayah setempat."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
