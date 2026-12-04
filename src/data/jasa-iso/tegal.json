@@ -1,9 +1,10 @@
 {
   "slug": "tegal",
-  "lastmod": "2026-10-09T05:09:13Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-04T13:41:28Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Tegal dapat diarahkan pada kesiapan persiapan audit sertifikasi eksternal. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Tegal merupakan salah satu pusat pertumbuhan ekonomi di Jawa Tengah yang memiliki karakteristik wilayah dinamis dengan perpaduan sektor perdagangan, jasa, dan industri pengolahan. Sebagai kota yang strategis di jalur pantai utara, Tegal terus mengalami perkembangan aktivitas bisnis yang menuntut standar operasional lebih baik untuk meningkatkan daya saing di tingkat regional. Memahami dinamika lokal ini menjadi penting bagi pelaku usaha dalam menyesuaikan sistem manajemen internal agar selaras dengan tuntutan pasar yang semakin kompetitif. Dengan memperhatikan karakteristik lingkungan bisnis di Tegal, setiap organisasi dapat lebih efektif dalam mengintegrasikan standar profesional ke dalam alur kerja harian guna mencapai efisiensi yang berkelanjutan bagi pertumbuhan perusahaan di wilayah ini."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
