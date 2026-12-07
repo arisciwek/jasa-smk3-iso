@@ -1,9 +1,10 @@
 {
   "slug": "jakarta-timur",
-  "lastmod": "2026-10-09T05:44:18Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-07T09:42:46Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Jakarta Timur dapat diarahkan pada kesiapan dokumen, rekaman, dan bukti penerapan yang sudah tersedia. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Jakarta Timur merupakan salah satu wilayah administratif di area Jakarta & Sekitarnya yang dikenal memiliki mobilitas tinggi dengan karakteristik wilayah yang sangat dinamis. Sebagai bagian dari megapolitan, kawasan ini mencakup perpaduan area residensial, pusat kegiatan ekonomi, serta berbagai aktivitas perkantoran dan organisasi yang tersebar luas. Kondisi geografis dan keragaman aktivitas di Jakarta Timur menuntut setiap organisasi untuk terus menyesuaikan pola koordinasi internal mereka demi mendukung kelancaran operasional harian. Oleh karena itu, pemahaman mendalam terhadap lanskap lokal dan pola interaksi masyarakat setempat menjadi faktor penting dalam merancang strategi pengelolaan operasional yang efektif dan relevan bagi setiap entitas di wilayah ini."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
