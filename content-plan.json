@@ -368,14 +368,16 @@
       "type": "create",
       "title": "Checklist K3 Mingguan yang Tidak Berlebihan",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi checklist K3 mingguan yang praktis",
       "keywords": [
         "checklist K3",
         "inspeksi mingguan"
       ],
-      "brief": "Berikan prinsip menyusun checklist singkat yang fokus pada risiko utama dan mudah ditindaklanjuti."
+      "brief": "Berikan prinsip menyusun checklist singkat yang fokus pada risiko utama dan mudah ditindaklanjuti.",
+      "publishedAt": "2026-12-07T23:51:13Z",
+      "slug": "checklist-k3-mingguan"
     },
     {
       "id": "menulis-prosedur-kerja",
