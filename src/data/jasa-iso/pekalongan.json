@@ -1,9 +1,10 @@
 {
   "slug": "pekalongan",
-  "lastmod": "2026-10-09T06:16:32Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-08T11:48:28Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Pekalongan dapat diarahkan pada keterlibatan pekerja dan komunikasi dalam sistem manajemen. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai wilayah administratif di Provinsi Jawa Tengah, Kota Pekalongan memiliki karakteristik urban yang terus berkembang seiring dinamika masyarakat lokalnya. Posisi kota ini menjadikannya pusat interaksi sosial dan ekonomi bagi warga di sekitarnya. Pemerintah kota berperan dalam mengatur tata ruang dan kebijakan daerah untuk menunjang kebutuhan penduduknya. Bagi organisasi yang berada di Pekalongan, pemahaman terhadap konteks administratif dan kondisi lingkungan kota ini menjadi dasar yang relevan untuk merencanakan kegiatan operasional yang sesuai dengan karakteristik wilayah setempat."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
