@@ -1,9 +1,10 @@
 {
   "slug": "kediri",
-  "lastmod": "2026-10-09T06:29:25Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-11T16:18:35Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Kediri dapat diarahkan pada pengukuran kemajuan penerapan agar rencana kerja dapat diperiksa kembali. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Kediri merupakan salah satu pusat aktivitas penting di wilayah Jawa Timur yang memiliki peran strategis dalam dinamika ekonomi regional. Sebagai kota yang menjadi titik temu berbagai kegiatan di sekitarnya, wilayah ini memiliki karakteristik lingkungan yang mendukung pertumbuhan berbagai sektor usaha lokal. Keberadaan Kediri sebagai bagian dari lanskap administratif Jawa Timur menjadikannya area yang relevan bagi pengembangan layanan profesional yang berbasis pada kebutuhan wilayah tersebut. Memahami konteks lokal ini sangat penting untuk memastikan bahwa setiap pendekatan yang diambil selaras dengan kondisi sosial dan ekonomi yang berkembang di sekitarnya."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
