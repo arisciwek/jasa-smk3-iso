@@ -384,14 +384,16 @@
       "type": "create",
       "title": "Tips Menulis Prosedur Kerja yang Dipahami Operator",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi penulisan prosedur kerja yang mudah dipahami",
       "keywords": [
         "prosedur kerja aman",
         "instruksi kerja K3"
       ],
-      "brief": "Jelaskan bahasa, urutan, visual, validasi pengguna, dan pengendalian perubahan prosedur."
+      "brief": "Jelaskan bahasa, urutan, visual, validasi pengguna, dan pengendalian perubahan prosedur.",
+      "publishedAt": "2026-12-12T15:38:12Z",
+      "slug": "menulis-prosedur-kerja"
     },
     {
       "id": "rapat-k3-produktif",
