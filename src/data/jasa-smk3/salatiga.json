@@ -1,9 +1,10 @@
 {
   "slug": "salatiga",
-  "lastmod": "2026-10-09T06:44:57Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-13T14:20:49Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Salatiga dapat diarahkan pada penyusunan prioritas perbaikan berdasarkan risiko, bukan urutan dokumen. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai bagian dari wilayah Jawa Tengah, Salatiga dikenal memiliki lanskap perbukitan yang cukup khas sehingga memengaruhi pola mobilitas serta dinamika aktivitas harian masyarakat setempat. Konteks geografis ini menjadi bagian penting dalam memahami rutinitas kerja, terutama bagi organisasi yang beroperasi di area dengan elevasi bervariasi atau aksesibilitas tertentu. Pendekatan layanan kesehatan dan keselamatan kerja di kota ini sebaiknya sensitif terhadap kondisi lokal tersebut, di mana karakteristik lingkungan dapat memengaruhi faktor risiko seperti kelelahan fisik atau keselamatan evakuasi. Oleh karena itu, pemahaman mendalam tentang spesifikasi wilayah Salatiga membantu memastikan bahwa rekomendasi yang diberikan tidak hanya bersifat generik, tetapi juga relevan dengan realitas lapangan di Jawa Tengah, sehingga program pengendalian risiko dapat diimplementasikan secara lebih efektif dan kontekstual bagi setiap entitas yang beroperasi di kota tersebut."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
