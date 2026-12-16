@@ -1,9 +1,10 @@
 {
   "slug": "cilacap",
-  "lastmod": "2026-10-09T06:40:13Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-16T21:39:00Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Cilacap dapat diarahkan pada penyusunan indikator kinerja dan pelaporan manajemen. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai bagian dari wilayah Jawa Tengah, Cilacap memiliki posisi geografis yang strategis di pesiser selatan. Konteks lokal ini membentuk karakter wilayah yang berkaitan erat dengan dinamika pesisir serta keterhubungan antar wilayah dalam provinsi. Dalam memahami lingkungan operasional, faktor-faktor yang berkaitan dengan letak geografis dan keterlibatan wilayah menjadi pertimbangan penting. Pendekatan ini membantu pembaca memahami bagaimana lokasi spesifik di Cilacap memengaruhi konteks pelayanan atau aktivitas di wilayah tersebut secara umum, tanpa merujuk pada klaim industri atau jarak tempuh tertentu yang tidak tersedia."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
