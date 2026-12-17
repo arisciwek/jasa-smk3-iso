@@ -401,14 +401,16 @@
       "type": "create",
       "title": "Cara Membuat Rapat K3 Lebih Produktif",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi rapat K3 yang fokus pada keputusan dan tindak lanjut",
       "keywords": [
         "rapat K3",
         "komunikasi keselamatan"
       ],
-      "brief": "Berikan format agenda, data yang dibawa, keputusan yang dicatat, dan pemantauan tindakan."
+      "brief": "Berikan format agenda, data yang dibawa, keputusan yang dicatat, dan pemantauan tindakan.",
+      "publishedAt": "2026-12-17T07:21:12Z",
+      "slug": "rapat-k3-produktif"
     },
     {
       "id": "menentukan-prioritas-perbaikan",
