@@ -1,9 +1,10 @@
 {
   "slug": "cikarang",
-  "lastmod": "2026-10-09T07:50:42Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-17T14:59:57Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Cikarang dapat diarahkan pada kesiapan audit internal dan cara memastikan temuan memiliki pemilik. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Cikarang merupakan salah satu wilayah administratif di Jawa Barat yang memiliki dinamika lokal unik bagi masyarakat dan pelaku usaha setempat. Konteks geografis dan demografis area ini memengaruhi bagaimana layanan perusahaan beroperasi sehari-hari. Pendekatan lokal yang akurat membantu pembaca memahami realitas di lapangan tanpa asumsi berlebihan. Informasi yang relevan secara spesifik untuk wilayah Cikarang, Jawa Barat, mendukung kesiapan organisasi dalam menyesuaikan prosedur operasional. Fokus pada karakteristik daerah memastikan diskusi tetap berpijak pada fakta yang dapat diverifikasi. Hal ini penting agar setiap keputusan bisnis atau keamanan kerja mencerminkan kondisi asli lingkungan sekitar. Penekanan pada aspek lokalitas meningkatkan relevansi materi bagi para pemangku kepentingan di kawasan tersebut."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
