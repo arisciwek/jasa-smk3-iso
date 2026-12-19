@@ -1,9 +1,10 @@
 {
   "slug": "karawang",
-  "lastmod": "2026-10-09T06:59:16Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-19T11:52:23Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Karawang dapat diarahkan pada kesiapan komunikasi dan koordinasi tim lintas fungsi. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai kota yang secara administratif tercantum di wilayah Jawa Barat, Karawang memiliki dinamika lingkungan usaha yang memerlukan pemahaman konteks lokal. Pendekatan layanan sebaiknya tidak serta merta mengasumsikan profil industri yang seragam, melainkan mempertimbangkan variasi kondisi operasional di area tersebut. Kesesuaian prosedur dengan realitas di lapangan menjadi aspek krusial agar dokumen kerja dapat diterapkan secara efektif tanpa menyamaratakan semua entitas usaha. Dengan mengakui bahwa tata letak geografis dan regulasi daerah dapat memengaruhi mekanisme pelaporan, diskusi awal perlu berfokus pada verifikasi data yang tersedia. Hal ini memastikan bahwa langkah-langkah teknis yang diambil relevan dengan batas wilayah administratif tersebut, bukan sekadar formalitas yang mengabaikan nuansa spesifik dari lokasi bisnis."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
