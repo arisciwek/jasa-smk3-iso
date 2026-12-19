@@ -417,14 +417,16 @@
       "type": "create",
       "title": "Menentukan Prioritas Perbaikan K3 dengan Sumber Daya Terbatas",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi penentuan prioritas perbaikan keselamatan kerja",
       "keywords": [
         "prioritas perbaikan K3",
         "rencana kerja K3"
       ],
-      "brief": "Jelaskan cara mengurutkan tindakan berdasarkan risiko, kewajiban, dampak, dan kemampuan pelaksanaan."
+      "brief": "Jelaskan cara mengurutkan tindakan berdasarkan risiko, kewajiban, dampak, dan kemampuan pelaksanaan.",
+      "publishedAt": "2026-12-19T13:16:57Z",
+      "slug": "menentukan-prioritas-perbaikan"
     },
     {
       "id": "membangun-kebiasaan-inspeksi",
