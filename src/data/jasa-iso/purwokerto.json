@@ -1,9 +1,10 @@
 {
   "slug": "purwokerto",
-  "lastmod": "2026-10-09T07:38:04Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-21T16:47:46Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Purwokerto dapat diarahkan pada kesiapan konsultasi onsite, akses lokasi, dan penanggung jawab lapangan. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai kota yang terletak di Jawa Tengah, Purwokerto memiliki dinamika lokal yang membentuk pola kebutuhan layanan organisasi di wilayah tersebut. Konteks administratif ini menjadi acuan dasar untuk memahami lanskap usaha, infrastruktur, serta kebiasaan kerja masyarakat setempat yang memengaruhi pelaksanaan pendampingan. Tanpa perlu mengarang detail spesifik seperti jarak atau jumlah industri, fokus tetap tertuju pada realitas lapangan di Jawa Tengah yang menjadi parameter relevan. Pendekatan ini memastikan diskusi terkait layanan dapat berpijak pada kondisi riak daerah, sehingga setiap langkah perencanaan dan evaluasi dapat disesuaikan dengan karakteristik lokal Purwokerto yang unik serta keterkaitan wilayahnya dengan lingkungan Jawa Tengah secara umum."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
