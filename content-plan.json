@@ -433,14 +433,16 @@
       "type": "create",
       "title": "Membangun Kebiasaan Inspeksi yang Konsisten",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi kebiasaan inspeksi keselamatan kerja yang konsisten",
       "keywords": [
         "kebiasaan inspeksi",
         "disiplin K3"
       ],
-      "brief": "Bahas pembagian peran, waktu yang realistis, pencatatan sederhana, dan umpan balik."
+      "brief": "Bahas pembagian peran, waktu yang realistis, pencatatan sederhana, dan umpan balik.",
+      "publishedAt": "2026-12-23T07:17:43Z",
+      "slug": "membangun-kebiasaan-inspeksi"
     },
     {
       "id": "mempersiapkan-konsultasi-k3",
