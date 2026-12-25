@@ -1,9 +1,10 @@
 {
   "slug": "cirebon",
-  "lastmod": "2026-10-09T07:59:06Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-25T07:35:33Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Cirebon dapat diarahkan pada koordinasi dengan pemasok, kontraktor, dan pihak terkait lainnya. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Cirebon merupakan kota di pesisir utara Jawa Barat yang memiliki dinamika aktivitas ekonomi khas kawasan pesisir, seperti perdagangan dan jasa pendukung. Karakteristik lokasi ini memengaruhi pola mobilitas dan interaksi antar-pengguna layanan dalam wilayah administratif tersebut. Konteks geografis dan administratif ini relevan menjadi acuan bagi perusahaan yang merancang sistem manajemen, karena operasional sering kali menyesuaikan dengan infrastruktur dan kebiasaan lokal. Dengan memahami posisi Cirebon sebagai bagian dari Jawa Barat, perencanaan layanan dapat lebih tepat sasaran tanpa harus mengasumsikan keseragaman dengan kota lain di sekitarnya."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
