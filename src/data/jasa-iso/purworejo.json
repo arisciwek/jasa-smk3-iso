@@ -1,9 +1,10 @@
 {
   "slug": "purworejo",
-  "lastmod": "2026-10-09T08:02:08Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-26T14:06:42Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Purworejo dapat diarahkan pada pemetaan proses, risiko, dan peluang organisasi. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Purworejo sebagai kota di Jawa Tengah menempati posisi strategis di Pulau Jawa dengan latar belakang budaya dan sejarah yang kaya, mencerminkan identitas lokal yang kuat melalui tradisi dan kehidupan sehari-hari warga. Geografis, wilayah ini dikenal memiliki lanskap yang bergabung antara area pertanian dan pengembangan permukiman, sekaligus menjalankan peran sebagai pusat aktivitas di tengah Jawa. Masyarakat setempat secara umumnya menunjukkan nilai gotong royong dan penghormatan terhadap warisan lokal, yang menjadi fondasi dalam pembangunan masyarakat dan pelayanan publik di kota ini."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
