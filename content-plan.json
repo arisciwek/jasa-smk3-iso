@@ -450,14 +450,16 @@
       "type": "create",
       "title": "Mempersiapkan Konsultasi K3 agar Lebih Efektif",
       "category": "Tips & Panduan",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-tips.svg",
       "imageAlt": "Ilustrasi persiapan konsultasi keselamatan kerja",
       "keywords": [
         "konsultasi K3",
         "persiapan audit K3"
       ],
-      "brief": "Buat daftar informasi, dokumen, lokasi, dan pertanyaan yang sebaiknya disiapkan sebelum konsultasi."
+      "brief": "Buat daftar informasi, dokumen, lokasi, dan pertanyaan yang sebaiknya disiapkan sebelum konsultasi.",
+      "publishedAt": "2026-12-26T07:19:11Z",
+      "slug": "mempersiapkan-konsultasi-k3"
     },
     {
       "id": "layanan-smk3-cilegon",
