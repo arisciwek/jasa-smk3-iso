@@ -466,14 +466,16 @@
       "type": "create",
       "title": "Kapan Perusahaan di Cilegon Membutuhkan Pendampingan SMK3",
       "category": "Layanan Lokal",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-lokal.svg",
       "imageAlt": "Ilustrasi layanan konsultasi SMK3 untuk perusahaan di Cilegon",
       "keywords": [
         "jasa SMK3 Cilegon",
         "konsultan K3 Cilegon"
       ],
-      "brief": "Jelaskan tanda kebutuhan pendampingan lokal tanpa mengarang sektor, jumlah perusahaan, atau kondisi kawasan."
+      "brief": "Jelaskan tanda kebutuhan pendampingan lokal tanpa mengarang sektor, jumlah perusahaan, atau kondisi kawasan.",
+      "publishedAt": "2026-12-28T19:14:29Z",
+      "slug": "layanan-smk3-cilegon"
     },
     {
       "id": "persiapan-konsultasi-k3-serang",
