@@ -1,9 +1,10 @@
 {
   "slug": "jakarta-selatan",
-  "lastmod": "2026-10-09T08:38:29Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-28T07:57:26Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Jakarta Selatan dapat diarahkan pada kesiapan konsultasi onsite, akses lokasi, dan penanggung jawab lapangan. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Sebagai bagian dari wilayah Jakarta & Sekitarnya, Jakarta Selatan merupakan area administratif yang memiliki dinamika aktivitas ekonomi yang beragam. Karakteristik wilayah ini mencakup perpaduan antara pusat perkantoran, kawasan komersial, serta area pemukiman yang padat. Kondisi geografis dan tata ruang yang bervariasi di berbagai kecamatan menjadikan Jakarta Selatan memiliki profil risiko lingkungan kerja yang berbeda-beda bagi setiap organisasi. Pemahaman terhadap konteks lokal ini penting guna memastikan bahwa setiap rencana kerja yang disusun dapat menyesuaikan dengan kondisi lapangan serta karakteristik operasional yang spesifik di wilayah tersebut."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
