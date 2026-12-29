@@ -1,9 +1,10 @@
 {
   "slug": "purworejo",
-  "lastmod": "2026-10-09T08:45:22Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-29T08:08:22Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-smk3"
+    "baseline-jasa-smk3",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja untuk organisasi di Purworejo dapat diarahkan pada pemetaan aktivitas kerja dan titik keputusan yang berisiko. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Purworejo merupakan salah satu kabupaten di Jawa Tengah yang memiliki dinamika lokal unik bagi pelaku usaha di wilayah tersebut. Konteks geografis dan struktur masyarakat setempat sering kali menjadi pertimbangan awal dalam perencanaan operasional, mengingat keterhubungan antararea kerja dan mobilitas tenaga kerja dapat bervariasi. Tanpa data spesifik mengenai jenis industri dominan di daerah ini, pembahasan tetap berfokus pada pemahaman kondisi nyata di lapangan. Pendekatan yang tepat adalah menilai kesiapan organisasi berdasarkan lingkungan lokal yang ada, sambil memastikan bahwa standar keselamatan dan kesehatan kerja diterapkan sesuai dengan kebutuhan aktual. Hal ini membantu mencegah asumsi keliru dan mendukung proses evaluasi yang lebih objektif serta relevan dengan situasi di Purworejo saat ini."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
