@@ -1,9 +1,10 @@
 {
   "slug": "merak",
-  "lastmod": "2026-10-09T08:24:42Z",
-  "nextTopic": "editorial-review",
+  "lastmod": "2026-12-30T15:58:54Z",
+  "nextTopic": "sektor-usaha-lokal",
   "completedTopics": [
-    "baseline-jasa-iso"
+    "baseline-jasa-iso",
+    "karakteristik-lokal"
   ],
   "paragraphs": [
     {
@@ -17,6 +18,11 @@
     {
       "topic": "rencana-tindak-lanjut",
       "text": "Rencana kerja sertifikasi untuk organisasi di Merak dapat diarahkan pada koordinasi dengan pemasok, kontraktor, dan pihak terkait lainnya. Hasil awal perlu diterjemahkan menjadi prioritas, penanggung jawab, batas waktu, dan bukti penerapan sehingga pendampingan onsite maupun jarak jauh dapat ditinjau secara objektif sebelum audit sertifikasi eksternal dilaksanakan."
+    },
+    {
+      "topic": "karakteristik-lokal",
+      "text": "Merak merupakan wilayah di Provinsi Banten, bagian barat Pulau Jawa, yang secara geografis terletak di kawasan pesisir dengan keterkaitan historis pada aktivitas pelabuhan dan lintas selat. Konteks semacam ini—mulai dari pola mobilitas penduduk, keterjangkauan layanan publik, hingga keragaman kegiatan ekonomi di sekitar area—menjadi pertimbangan penting bagi organisasi yang menyusun rencana kerja di Merak. Pendekatan yang tepat adalah merujuk pada kondisi nyata di lapangan, bukan memindahkan asumsi dari daerah lain, agar setiap langkah pengembangan atau kepatuhan tetap relevan dengan situasi yang sesungguhnya dihadapi pelaku usaha setempat."
     }
-  ]
+  ],
+  "lastUpdatedTopic": "karakteristik-lokal"
 }
