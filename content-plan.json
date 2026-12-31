@@ -482,14 +482,16 @@
       "type": "create",
       "title": "Persiapan Awal Konsultasi K3 di Serang",
       "category": "Layanan Lokal",
-      "status": "planned",
+      "status": "published",
       "image": "/assets/images/icon-lokal.svg",
       "imageAlt": "Ilustrasi persiapan konsultasi K3 untuk perusahaan di Serang",
       "keywords": [
         "jasa SMK3 Serang",
         "konsultan K3 Serang"
       ],
-      "brief": "Berikan panduan persiapan konsultasi lokal yang praktis dan tidak mengulang halaman layanan city."
+      "brief": "Berikan panduan persiapan konsultasi lokal yang praktis dan tidak mengulang halaman layanan city.",
+      "publishedAt": "2026-12-31T07:58:52Z",
+      "slug": "persiapan-konsultasi-k3-serang"
     },
     {
       "id": "layanan-k3-tangerang",
